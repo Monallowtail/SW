@@ -83,13 +83,10 @@ h3 {
 .overview-section > h2,
 .contents > h2,
 .home-records > h2,
-.content-section > h2 {
-  padding-bottom: 10px;
-  border-bottom: 1px solid var(--section-rule);
-}
-
+.content-section > h2,
 .featured-content > h2 {
-  padding-bottom: 10px;
+  margin-bottom: 12px;
+  padding-bottom: 3px;
   border-bottom: 1px solid var(--section-rule);
 }
 
@@ -574,7 +571,7 @@ img {
   margin-top: 54px;
 }
 
-.record-subsection {
+.record-subsection + .record-subsection {
   margin-top: 30px;
 }
 
