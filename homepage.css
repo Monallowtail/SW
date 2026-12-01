@@ -530,6 +530,22 @@ img {
   line-height: 1.7;
 }
 
+.video-embeds {
+  margin-top: 14px;
+}
+
+.video-embeds iframe {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  border: 0;
+}
+
+.video-embeds figcaption {
+  margin-top: 6px;
+}
+
 .video-link-list,
 .video-links {
   margin-top: 14px;
