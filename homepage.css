@@ -470,6 +470,10 @@ img {
   margin-top: 23px;
 }
 
+#conferences .timeline-item + .timeline-item {
+  margin-top: 16px;
+}
+
 .timeline-item dt {
   padding-top: 2px;
   color: var(--muted);
@@ -599,8 +603,11 @@ img {
 
 .schedule-table th:last-child,
 .schedule-table td:last-child {
-  width: 26%;
   padding-right: 0;
+}
+
+.schedule-time {
+  white-space: nowrap;
 }
 
 .home-records {
