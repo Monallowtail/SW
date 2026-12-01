@@ -471,6 +471,7 @@ img {
 .timeline-item {
   display: grid;
   grid-template-columns: 115px minmax(0, 1fr);
+  align-items: baseline;
   gap: 20px;
 }
 
@@ -483,10 +484,12 @@ img {
   margin-top: 16px;
 }
 
-.timeline-item dt {
-  padding-top: 2px;
+.timeline-item > dt {
   color: var(--muted);
-  font-size: var(--detail-text-size);
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1.5;
+  font-variant-numeric: tabular-nums;
   overflow-wrap: anywhere;
 }
 
@@ -879,13 +882,9 @@ img {
   }
 
   .timeline-item {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
+    align-items: start;
     gap: 1px;
-  }
-
-  .timeline-item dt {
-    padding-top: 0;
-    line-height: 1.55;
   }
 
   .timeline-item + .timeline-item {
