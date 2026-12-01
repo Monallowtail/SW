@@ -38,6 +38,10 @@ a {
   text-decoration: none;
 }
 
+.inline-link {
+  font-weight: 600;
+}
+
 a:hover {
   color: var(--orange);
 }
