@@ -425,13 +425,12 @@ img {
 }
 
 .content-section > h2 + h3,
-.content-section > .section-index + h3,
 .content-section > h3 + .talk-list {
   margin-top: 0;
 }
 
-.content-section > p + .section-index {
-  margin-top: 8px;
+#talks > p + h3 {
+  margin-top: 20px;
 }
 
 .publication {
@@ -479,6 +478,7 @@ img {
   margin-top: 23px;
 }
 
+#notices .timeline-item + .timeline-item,
 #conferences .timeline-item + .timeline-item {
   margin-top: 16px;
 }
@@ -693,6 +693,25 @@ img {
   margin-top: 18px;
 }
 
+.talk-list + .talk-year {
+  margin-top: 24px;
+}
+
+.talk-year > summary {
+  min-height: 44px;
+  padding-block: 9px;
+  border-bottom: 1px solid var(--rule);
+  color: var(--link);
+  font-size: var(--subsection-title-size);
+  font-weight: 500;
+  line-height: 1.6;
+  cursor: pointer;
+}
+
+.talk-year > .talk-list {
+  margin-block: 12px 20px;
+}
+
 .talk-record,
 .record-list > li {
   min-width: 0;
@@ -743,11 +762,7 @@ img {
 
   .home-header {
     row-gap: 20px;
-  }
-
-  .home-header .header-contact {
-    padding-top: 6px;
-    border-top: 1px solid rgb(238 235 232 / 28%);
+    padding-bottom: 28px;
   }
 
   .identity {
@@ -888,11 +903,16 @@ img {
 
   .contact-links a {
     display: inline-flex;
-    align-items: flex-start;
+    align-items: center;
     justify-content: center;
     min-width: 44px;
     min-height: 44px;
-    padding-top: 3px;
+  }
+}
+
+@media (max-width: 650px) and (pointer: coarse) {
+  .home-header {
+    padding-bottom: 16px;
   }
 }
 
