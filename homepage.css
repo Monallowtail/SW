@@ -411,12 +411,31 @@ img {
   margin-bottom: 20px;
 }
 
-.section-index {
+.section-index,
+.section-index-group {
   display: flex;
   flex-wrap: wrap;
   gap: 7px 22px;
+}
+
+.section-index {
   margin: 0 0 28px;
   font-size: 14px;
+}
+
+.section-index-group {
+  flex-basis: 100%;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.section-index-group + .section-index-group {
+  margin-top: 11px;
+}
+
+.section-index-group > li {
+  margin: 0;
 }
 
 .content-section + .content-section {
@@ -890,7 +909,8 @@ img {
     font-size: 20px;
   }
 
-  .section-index {
+  .section-index,
+  .section-index-group {
     gap: 7px 18px;
   }
 
