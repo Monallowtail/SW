@@ -814,9 +814,18 @@ img {
     padding-top: 27px;
   }
 
+  .home-main {
+    padding-top: 16px;
+  }
+
   .home-illustration {
     width: min(100%, 280px);
-    margin-bottom: 32px;
+    margin-bottom: 24px;
+  }
+
+  .home-illustration img {
+    width: min(100%, 240px);
+    margin-inline: auto;
   }
 
   .home-illustration figcaption {
