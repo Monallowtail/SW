@@ -183,10 +183,19 @@ img {
   color: var(--orange);
 }
 
+.home-header .site-title {
+  line-height: 1.45;
+}
+
 .affiliation {
   margin-top: 7px;
   font-size: 14px;
   line-height: 1.8;
+}
+
+.home-header .affiliation {
+  margin-top: 0;
+  line-height: 1.55;
 }
 
 .site-nav {
@@ -926,6 +935,10 @@ img {
 }
 
 @media (pointer: coarse) {
+  .home-header {
+    padding-bottom: 8px;
+  }
+
   .section-index a,
   .featured-content .text-link {
     display: inline-flex;
@@ -935,7 +948,7 @@ img {
 
   .contact-links a {
     display: inline-flex;
-    align-items: center;
+    align-items: flex-start;
     justify-content: center;
     min-width: 44px;
     min-height: 44px;
@@ -944,7 +957,7 @@ img {
 
 @media (max-width: 650px) and (pointer: coarse) {
   .home-header {
-    padding-bottom: 16px;
+    padding-bottom: 4px;
   }
 }
 
