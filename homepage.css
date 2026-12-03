@@ -595,6 +595,10 @@ img {
   margin-top: 28px;
 }
 
+details.video-group > .timeline {
+  margin-top: 12px;
+}
+
 .appearance-list {
   margin: 0;
   padding: 0;
@@ -732,6 +736,7 @@ img {
   margin-top: 24px;
 }
 
+.video-group > summary,
 .talk-year > summary {
   min-height: 44px;
   padding-block: 9px;
